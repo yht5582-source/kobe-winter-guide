@@ -62,3 +62,4 @@ header:after{content:"";display:block;height:7px;background:var(--stripe)}
 
 body{font-size:16px}.quiet,.status,.card p,.gpsbox p,.mapfoot p{font-size:14px}.eyebrow,.pill{font-size:14px}.btn{min-height:44px}.lanterns{display:none}.datebar{overflow-x:auto}.daytab{min-width:58px} .toolbar a{margin:0}a:focus-visible{outline:3px solid #cc8538}
 .station-note{margin:12px 0;padding:12px 14px;border-left:3px solid #b58a42;background:#f1f4ee;border-radius:8px;font-size:14px;line-height:1.75}.station-note strong{color:#274e43}.station-note .actions{margin-top:8px}.station-note .btn{font-size:14px;min-height:40px}
+@media(max-width:800px){.hero:before{inset:0 -18px}}
