@@ -22,6 +22,9 @@ a{color:#244f5b}strong{color:#975435;font-size:14px;letter-spacing:2px}
 </main>
 <script>
 (async function openGuide() {
+  if (document.readyState === 'loading') {
+    await new Promise(resolve => document.addEventListener('DOMContentLoaded', resolve, {once:true}));
+  }
   const status = document.getElementById('message');
   const secret = location.hash.slice(1);
   if (!/^[0-9a-f]{64}$/i.test(secret)) {
